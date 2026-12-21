@@ -3,20 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PigmentPunchers Support</title>
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f5f5f3">
 <link rel="stylesheet" href="style.css">
-</head>
-<body><main>
-<p class="mark"><span class="p">PIGMENT</span><br>PUNCHERS</p>
-<p class="tag">CREATE &bull; MIX &bull; INVENT</p>
-<h1>Support</h1>
-<p>PigmentPunchers is a custom automotive paint studio for iPhone. Invent a paint, see it on realistic 3D samples under studio, daylight and night lighting, spray it in the Paint Booth, and share a concept card with your painter.</p>
-<h2>Get help</h2>
-<p>Questions, problems or ideas: <a href="https://github.com/412donklifecustoms/pigmentpunchers-site/issues/new">send us a message</a> (a free GitHub account is needed to post). We read every message.</p>
-<h2>Common questions</h2>
-<p><strong>Where are my exported cards and paint files?</strong> Open the Files app, then On My iPhone &rsaquo; PigmentPunchers &rsaquo; Exports.</p>
-<p><strong>Are the colours exact?</strong> No. PigmentPunchers shows realistic digital previews to help you and your painter agree on an idea. Screens and real paint differ, so always confirm with a sprayed test panel.</p>
-<p><strong>Do I need an account or internet?</strong> No. Everything works offline and stays on your phone.</p>
-<nav><a href="privacy.html">Privacy policy</a></nav>
-</main></body>
-</html>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<title>PigmentPunchers — Automotive paint &amp; wrap studio</title>
+<meta name="description" content="Explore custom paint and vinyl finishes in 3D. See the light shift, preview a photo of your car and take your favorite finish to a shop.">
+<script src="finish.js" defer></script>
+</head><body>
+<a class="skip" href="#studio">Skip to the studio</a>
+<header><a class="brand" href="./" aria-label="PigmentPunchers home"><svg viewBox="0 0 48 35" aria-hidden="true"><path fill="currentColor" d="M0 28 14 1l7 5L7 33zM13 28 27 1l7 5-14 27zm13 0L40 1l7 5-14 27z"/></svg>PigmentPunchers</a><nav aria-label="Main"><a class="desktop" href="#lights">Lighting</a><a href="#studio">Studio</a><a href="support.html">Support</a><a class="contact" href="mailto:pigmentpunchers@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></nav></header>
+<main>
+<section class="story" id="finishes" aria-label="Explore finishes">
+<div class="stage">
+<div class="black"></div>
+<div class="titlelayer">
+<h1><span class="micro">Automotive paint &amp; wrap studio</span><span class="big" aria-hidden="true">PIGMENT</span><span class="sr">PigmentPunchers</span></h1>
+<div class="orbit" aria-hidden="true"></div>
+<div class="under"></div>
+</div>
+<div class="product">
+<canvas id="sample" role="img" aria-label="Aurora Circuit on a grooved paint sample. Drag sideways or use the arrow keys to rotate." tabindex="0"></canvas>
+<div class="fallback"></div>
+</div>
+<div class="controls">
+<div class="card">
+<div id="label" aria-live="polite"><div class="micro" id="kind">Chameleon paint</div><h2 id="name">Aurora Circuit</h2></div>
+<div class="swatches" role="group" aria-label="Pick a finish">
+<button type="button" aria-label="Aurora Circuit" title="Aurora Circuit" aria-pressed="true"><span></span></button>
+<button type="button" aria-label="Blood Garnet" title="Blood Garnet" aria-pressed="false"><span></span></button>
+<button type="button" aria-label="Old Racing Green" title="Old Racing Green" aria-pressed="false"><span></span></button>
+<button type="button" aria-label="Royal Violet" title="Royal Violet" aria-pressed="false"><span></span></button>
+<button type="button" aria-label="Mirror Silver" title="Mirror Silver" aria-pressed="false"><span></span></button>
+</div></div>
+<a href="#lights" class="micro scroll">Scroll to explore <svg width="16" height="21" viewBox="0 0 16 21" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 1v18M1 12l7 7 7-7"/></svg></a>
+<button id="motion" type="button" aria-label="Pause rotation" title="Pause rotation"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path id="symbol" d="M3 2h3v12H3zm7 0h3v12h-3z"/></svg></button>
+<div class="stepper"><div class="turn"><svg width="25" height="22" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M18 18c5-1 9-3 9-6 0-4-6-6-13-6S1 8 1 12s6 6 13 6m-4-4 4 4-4 4"/></svg>Drag to rotate</div>
+<div class="steprow"><span class="count"><b id="num">01</b> / 05</span><button id="prev" aria-label="Previous finish">←</button><button id="next" aria-label="Next finish">→</button></div></div>
+</div>
+<div class="lightcopy">
+<div class="micro">Light study &nbsp; / &nbsp; <span id="lfinish">Aurora Circuit</span></div>
+<h2>Follow <br>the light.</h2>
+<p>Watch the highlights roll across the curves. Switch the light to see what happens to the same finish after dark.</p>
+<div class="lighting" role="group" aria-label="Light the sample"><button aria-pressed="true">Studio</button><button aria-pressed="false">Sunlight</button><button aria-pressed="false">Night</button></div>
+<a href="#studio" class="micro">Inside the app &nbsp; ↓</a>
+</div>
+</div>
+<div id="lights" aria-hidden="true"></div>
+</section>
+<section id="studio">
+<div class="tour">
+<div class="micro">For iPhone &amp; iPad &nbsp; / &nbsp; Coming soon</div>
+<h2>From pigment<br>to panel.</h2>
+<p>Mix your own finish, try it on one of 19 body shells or outline the panels in a photo of your car.</p>
+<div class="chapters" role="group" aria-label="See the app">
+<button aria-pressed="true" data-src="create" data-alt="Aurora Circuit on a curved fender in Studio"><span>01</span>Paint studio</button>
+<button aria-pressed="false" data-src="mixer" data-alt="Freshly mixed pearl paint in a can"><span>02</span>Pigment Lab</button>
+<button aria-pressed="false" data-src="wrap" data-alt="The Wrap Studio with a blue film on a body shell"><span>03</span>Wrap Studio</button>
+<button aria-pressed="false" data-src="export" data-alt="Exporting a paint passport with lighting samples"><span>04</span>Paint passport</button>
+</div>
+</div>
+<div class="preview"><div class="phone"><img width="690" height="1496" id="screen" loading="lazy" src="create.jpg" alt="Aurora Circuit on a curved fender in Studio"></div></div>
+</section>
+<section class="help" id="support">
+<div><div class="micro">Support</div><h2>Need a hand?</h2></div>
+<div><p>Find a saved design, protect the trim on a photo or get your files ready for a shop.</p>
+<a class="solid" href="support.html">Get help <span>→</span></a><a class="email" href="mailto:pigmentpunchers@gmail.com">pigmentpunchers@gmail.com</a></div>
+</section>
+</main>
+<footer><div class="footline"><a class="brand" href="./" aria-label="PigmentPunchers home"><svg viewBox="0 0 48 35" aria-hidden="true"><path fill="currentColor" d="M0 28 14 1l7 5L7 33zM13 28 27 1l7 5-14 27zm13 0L40 1l7 5-14 27z"/></svg>PigmentPunchers</a><nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:pigmentpunchers@gmail.com">Email us <span aria-hidden="true">↗</span></a></nav></div>
+<div class="wordmark" aria-hidden="true">PUNCHERS</div></footer>
+</body></html>
